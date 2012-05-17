@@ -1,0 +1,7 @@
+Synapse (https://synapse.sagebase.org/) lets researchers organize and share research artifacts (data, code, analyses and documents) relevant to research collaboration and publication, across the web. The artifacts can be annotated with metadata (both free-form and using an ontology) to provide additional description and facilitate search.  An oversimplified description of Synapse is "a shared document management system", but it has carefully chosen features that make it much more useful. For instance, there is a published web (REST) interface exposing all of the back end functionality. Therefore anything you can do through the web interface can be done through other "clients".  For example you can upload data through the web interface, then retrieve it directly into an analysis session using the Synapse R client. 
+
+The code in this project is simply the web based client to the core Synapse REST services.
+
+The Synapse Web Client documentation can be found [here](https://sagebionetworks.jira.com/wiki/display/SWC/Home). If you have found a bug or want to follow our issue tracking, our JIRA site is [here](https://sagebionetworks.jira.com/browse/SWC).
+
+Check out our general [FAQ about Synapse](https://sagebionetworks.jira.com/wiki/display/PLFM/FAQ) or email us at synapseInfo@sagebase.org
